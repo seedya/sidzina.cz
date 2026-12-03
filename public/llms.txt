@@ -1,0 +1,28 @@
+# Pavel Sidžina
+
+> Nezávislý konzultant při vývoji e-shopů, tvůrce webů a aplikací, AI automatizace, dohledatelnost projektů a produktové řízení. Ostrava, Česká republika.
+
+Pavel pomáhá jednotlivcům, podnikatelům, firmám a týmům najít smysluplné řešení jejich digitálních projektů. Cílem spolupráce je najít společný průnik potřeb klienta a Pavlových zkušeností, od prvotního nápadu přes realizaci až po kontrolu funkčního výsledku. Preferuje efektivní part-time spolupráci. Osobní schůzky jsou možné po domluvě.
+
+## Služby
+- [Tvorba webů, projektů a aplikací](https://sidzina.cz/#webove-aplikace): Webové prezentace, komplexnější aplikace, interní nástroje, prototypy a propojení systémů.
+- [Nezávislý konzultant při vývoji e-shopu](https://sidzina.cz/#eshop-konzultace): Zastupování klienta při výběru dodavatele, tvorbě zadání, implementaci, kontrole kvality, rozpočtu a termínů. Pomoc s komunikací a řešením problémů.
+- [Dohledatelnost projektů v AI vyhledávání](https://sidzina.cz/#ai-vyhledavani): Srozumitelný obsah a struktura webu pro vyhledávače i AI asistenty. Projekt Ostrafski tisk slouží jako ukázka.
+- [Automatizace pomocí AI](https://sidzina.cz/#experience): Automatizace pracovních postupů a rutinních procesů od září 2026.
+- [Kreativní a produktové konzultace](https://sidzina.cz/#kreativni-konzultace): Nápady, facilitace, efektivní týmová spolupráce a produktové řízení.
+
+## Zkušenosti a projekty
+- [Pracovní zkušenosti](https://sidzina.cz/#experience): Shopsys (2012–2026: kodér, vedoucí, Scrum Master, kodérská výpomoc); Růžový slon (frontend od 2013); vlastní projekty a konzultace.
+- [Ibiseek.cz](https://ibiseek.cz/): Vyhledávání pro e-shopy, od roku 2026.
+- [Ostrafski](https://ostrafski.cz/): Vlastní značka a e-shop, od roku 2024.
+- [Ostrafski tisk](https://ostrafski-tisk.cz/): Potisk oblečení a hrnků, od roku 2025; ukázka dohledatelnosti projektu.
+- [Kompasem k sobě](https://kompasemsobe.cz/): Výcvik terapie vnitřního vedení (2024–06/2026), navazující Masterclass od 09/2026.
+- [Ukázky vytvořených webů a aplikací](https://sidzina.cz/#ai-weby): procjindra.cz, kompasemsobe.cz, dotekusmevu.cz, ostrafski-tisk.cz a cigifun.cz.
+
+## Kontakt a osobní schůzky
+- [Programování vašeho webu s AI v Ostravě](https://sidzina.cz/web-s-ai-ostrava/): Osobní konzultace v showroomu, společná tvorba návrhu nebo prototypu webu či aplikace a domluva dalšího postupu. Zkušenosti s kódováním, programováním a e-shopy od roku 2012, vlastní e-shop ostrafski.cz od roku 2024.
+- [Kontakt](https://sidzina.cz/#contact): pavel@sidzina.cz, +420 776 330 588.
+- [Osobní schůzka](https://sidzina.cz/#schuzka): Showroom Ostrafski, Střední 4, Ostrava. Termín po předchozí domluvě.
+- [Mapa](https://www.google.com/maps/search/?api=1&query=Ostrafski%2C%20St%C5%99edn%C3%AD%204%2C%20Ostrava)
+
+Aktuální informace a nabídka spolupráce: https://sidzina.cz/

@@ -99,7 +99,7 @@ document.addEventListener('DOMContentLoaded', function() {
     // Typewriter effect for hero title
     const heroTitle = document.querySelector('.hero-title');
     const titleText = 'Pavel Sidžina';
-    const subtitleText = 'člověk, kterého chceš v týmu';
+    const subtitleText = 'člověk, kterého chcete v týmu';
     
     function typeWriter(element, text, speed = 100) {
         element.textContent = '';

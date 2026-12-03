@@ -1,0 +1,241 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://sidzina.cz/#website",
+      "url": "https://sidzina.cz/",
+      "name": "Pavel Sidžina",
+      "inLanguage": "cs-CZ",
+      "publisher": {
+        "@id": "https://sidzina.cz/#pavel-sidzina"
+      }
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://sidzina.cz/#profile",
+      "url": "https://sidzina.cz/",
+      "name": "Pavel Sidžina | Weby, AI a nezávislé e-shop konzultace",
+      "description": "Pomáhám lidem, firmám a týmům proměnit nápady v užitečné digitální produkty. Tvořím weby a aplikace, automatizuji pracovní procesy pomocí AI a jako nezávislý e-commerce konzultant stojím na straně klienta při výběru dodavatele, implementaci a kontrole výsledku. Zaměřuji se také na dohledatelnost projektů v AI vyhledávání, produktové řízení, facilitaci a efektivní part-time spolupráci. Osobní schůzku lze domluvit v showroomu Ostrafski v Ostravě.",
+      "inLanguage": "cs-CZ",
+      "dateModified": "2026-12-03",
+      "isPartOf": {
+        "@id": "https://sidzina.cz/#website"
+      },
+      "mainEntity": {
+        "@id": "https://sidzina.cz/#pavel-sidzina"
+      },
+      "primaryImageOfPage": {
+        "@id": "https://sidzina.cz/#portrait"
+      },
+      "mentions": [
+        {
+          "@id": "https://sidzina.cz/#service-1"
+        },
+        {
+          "@id": "https://sidzina.cz/#service-2"
+        },
+        {
+          "@id": "https://sidzina.cz/#service-3"
+        },
+        {
+          "@id": "https://sidzina.cz/#service-4"
+        },
+        {
+          "@id": "https://sidzina.cz/#service-5"
+        },
+        {
+          "@id": "https://sidzina.cz/#service-6"
+        },
+        {
+          "@type": "WebSite",
+          "name": "Ibiseek.cz",
+          "url": "https://ibiseek.cz/",
+          "description": "Vyhledávání pro e-shopy, od roku 2026."
+        },
+        {
+          "@type": "WebSite",
+          "name": "Ostrafski tisk",
+          "url": "https://ostrafski-tisk.cz/",
+          "description": "Potisk oblečení a hrnků, od roku 2025; ukázka dohledatelnosti projektu."
+        },
+        {
+          "@type": "WebSite",
+          "name": "Ostrafski",
+          "url": "https://ostrafski.cz/",
+          "description": "Vlastní značka a e-shop, od roku 2024."
+        },
+        {
+          "@type": "WebSite",
+          "name": "Růžový slon",
+          "url": "https://ruzovyslon.cz/",
+          "description": "Frontend vývoj a kódování od roku 2013."
+        },
+        {
+          "@type": "WebSite",
+          "name": "Shopsys",
+          "url": "https://shopsys.cz/",
+          "description": "Pracovní zkušenosti v letech 2012 až 2026: kódování, vedení týmu, Scrum Master a kodérská výpomoc."
+        },
+        {
+          "@type": "WebSite",
+          "name": "Kompasem k sobě",
+          "url": "https://kompasemsobe.cz/",
+          "description": "Terapeutický výcvik 2024 až červen 2026; navazující Masterclass od září 2026."
+        },
+        {
+          "@type": "WebSite",
+          "name": "Procjindra.cz",
+          "url": "https://procjindra.cz/",
+          "description": "Ukázka vytvořeného webu."
+        },
+        {
+          "@type": "WebSite",
+          "name": "Dotek úsměvu",
+          "url": "https://dotekusmevu.cz/",
+          "description": "Ukázka vytvořeného webu."
+        },
+        {
+          "@type": "WebSite",
+          "name": "Cigifun.cz",
+          "url": "https://cigifun.cz/",
+          "description": "Ukázka vytvořeného webu."
+        }
+      ],
+      "relatedLink": "https://sidzina.cz/web-s-ai-ostrava/"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://sidzina.cz/#pavel-sidzina",
+      "name": "Pavel Sidžina",
+      "url": "https://sidzina.cz/",
+      "image": {
+        "@id": "https://sidzina.cz/#portrait"
+      },
+      "description": "Pomáhám lidem, firmám a týmům proměnit nápady v užitečné digitální produkty. Tvořím weby a aplikace, automatizuji pracovní procesy pomocí AI a jako nezávislý e-commerce konzultant stojím na straně klienta při výběru dodavatele, implementaci a kontrole výsledku. Zaměřuji se také na dohledatelnost projektů v AI vyhledávání, produktové řízení, facilitaci a efektivní part-time spolupráci. Osobní schůzku lze domluvit v showroomu Ostrafski v Ostravě.",
+      "jobTitle": [
+        "Nezávislý e-commerce konzultant",
+        "Webový a aplikační vývojář",
+        "Scrum Master",
+        "Product Owner",
+        "Team Leader"
+      ],
+      "email": "pavel@sidzina.cz",
+      "telephone": "+420776330588",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Ostrava",
+        "addressCountry": "CZ"
+      },
+      "knowsLanguage": "cs",
+      "knowsAbout": [
+        "Vývoj webových aplikací",
+        "Frontend development",
+        "E-commerce",
+        "Výběr dodavatele e-shopu",
+        "Kontrola kvality implementace",
+        "Automatizace pomocí AI",
+        "AI vyhledávání (GEO)",
+        "SEO",
+        "Produktové řízení",
+        "Agilní řízení projektů",
+        "Scrum",
+        "Facilitace",
+        "Budování týmů"
+      ],
+      "workLocation": {
+        "@id": "https://sidzina.cz/#showroom"
+      },
+      "subjectOf": {
+        "@id": "https://sidzina.cz/#profile"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://sidzina.cz/#portrait",
+      "contentUrl": "https://sidzina.cz/pavel-sidzina.jpg?v=3",
+      "width": 2048,
+      "height": 2048,
+      "caption": "Pavel Sidžina"
+    },
+    {
+      "@type": "Place",
+      "@id": "https://sidzina.cz/#showroom",
+      "name": "Showroom Ostrafski – osobní schůzky po domluvě",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Střední 4",
+        "addressLocality": "Ostrava",
+        "addressCountry": "CZ"
+      },
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=Ostrafski%2C%20St%C5%99edn%C3%AD%204%2C%20Ostrava",
+      "url": "https://sidzina.cz/#schuzka"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://sidzina.cz/#service-1",
+      "url": "https://sidzina.cz/web-s-ai-ostrava/",
+      "name": "Tvorba webů, projektů a aplikací",
+      "serviceType": "Tvorba webů, projektů a aplikací",
+      "description": "Webové prezentace, interaktivní aplikace, interní nástroje a propojení systémů. Od myšlenky přes funkční prototyp po hotový produkt.",
+      "provider": {
+        "@id": "https://sidzina.cz/#pavel-sidzina"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://sidzina.cz/#service-2",
+      "url": "https://sidzina.cz/#eshop-konzultace",
+      "name": "Nezávislá konzultace při vývoji e-shopu",
+      "serviceType": "Nezávislá konzultace při vývoji e-shopu",
+      "description": "Zastupování zájmů klienta při výběru dodavatele, zadání a implementaci e-shopu, řešení problémů a kontrola kvality, rozpočtu a termínů.",
+      "provider": {
+        "@id": "https://sidzina.cz/#pavel-sidzina"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://sidzina.cz/#service-3",
+      "url": "https://sidzina.cz/#ai-vyhledavani",
+      "name": "Dohledatelnost projektů ve vyhledávačích a AI",
+      "serviceType": "Dohledatelnost projektů ve vyhledávačích a AI",
+      "description": "Úprava struktury a obsahu webu pro srozumitelnost vyhledávačům a AI asistentům. Cílem je lepší dohledatelnost na relevantní dotazy. Ukázka: ostrafski-tisk.cz.",
+      "provider": {
+        "@id": "https://sidzina.cz/#pavel-sidzina"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://sidzina.cz/#service-4",
+      "url": "https://sidzina.cz/#experience",
+      "name": "Automatizace pomocí AI",
+      "serviceType": "Automatizace pomocí AI",
+      "description": "Automatizace procesů a pracovních postupů, propojení systémů a omezení rutinní práce.",
+      "provider": {
+        "@id": "https://sidzina.cz/#pavel-sidzina"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://sidzina.cz/#service-5",
+      "url": "https://sidzina.cz/#kreativni-konzultace",
+      "name": "Kreativní a produktové konzultace",
+      "serviceType": "Kreativní a produktové konzultace",
+      "description": "Kreativní vstupy, nové nápady a podpora při hledání řešení.",
+      "provider": {
+        "@id": "https://sidzina.cz/#pavel-sidzina"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://sidzina.cz/#service-6",
+      "url": "https://sidzina.cz/#seek",
+      "name": "Part-time spolupráce a týmová facilitace",
+      "serviceType": "Part-time spolupráce a týmová facilitace",
+      "description": "Efektivní part-time spolupráce, produktové řízení, facilitace a slaďování týmů.",
+      "provider": {
+        "@id": "https://sidzina.cz/#pavel-sidzina"
+      }
+    }
+  ]
+}

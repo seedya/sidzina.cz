@@ -1,102 +1,20 @@
-<!DOCTYPE html>
-<html lang="cs">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pavel Sidžina - Scrum Master, Product Owner, Team Leader | Portfolio</title>
-    
-    <!-- SEO Meta Tags -->
-    <meta name="description" content="Pavel Sidžina - zkušený Scrum Master, Product Owner a team leader. Specializuji se na budování týmů, product management, facilitaci a marketing. Part-time konzultace pro efektivní řízení projektů.">
-    <meta name="keywords" content="Pavel Sidžina, Scrum Master, Product Owner, team leader, facilitátor, agile, product management, marketing konzultant, týmová spolupráce, vedení projektů, Prague, Praha">
-    <meta name="author" content="Pavel Sidžina">
-    <meta name="robots" content="index, follow">
-    <meta name="language" content="cs">
-    
-    <!-- Open Graph Meta Tags (Facebook, LinkedIn, WhatsApp) -->
-    <meta property="og:title" content="Pavel Sidžina - Scrum Master, Product Owner, Team Leader">
-    <meta property="og:description" content="Zkušený Scrum Master a Product Owner specializující se na budování týmů, product management a efektivní řízení projektů. Part-time konzultace a vedení.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://sidzina.cz">
-    <meta property="og:image" content="https://sidzina.cz/pavel-sidzina.jpg?v=3">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Pavel Sidžina - Portfolio">
-    <meta property="og:locale" content="cs_CZ">
-    <meta property="og:site_name" content="Pavel Sidžina Portfolio">
-    
-    <!-- Facebook specific -->
-    <meta property="fb:app_id" content="">
-    
-    <!-- Twitter Card Meta Tags -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:site" content="@pavelsidžina">
-    <meta name="twitter:creator" content="@pavelsidžina">
-    <meta name="twitter:title" content="Pavel Sidžina - Scrum Master, Product Owner, Team Leader">
-    <meta name="twitter:description" content="Zkušený Scrum Master a Product Owner specializující se na budování týmů, product management a efektivní řízení projektů.">
-    <meta name="twitter:image" content="https://sidzina.cz/pavel-sidzina.jpg?v=3">
-    <meta name="twitter:image:alt" content="Pavel Sidžina - Portfolio">
-    
-    <!-- LinkedIn specific -->
-    <meta property="article:author" content="Pavel Sidžina">
-    
-    <!-- Schema.org structured data -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Pavel Sidžina",
-        "jobTitle": "Scrum Master, Front end developer, Tiskař, tvůrce WWW stránek",
-        "description": "Zkušený Scrum Master specializující se na budování týmů, frontend developer a tiskař triček, mikin, hrnků",
-        "url": "https://sidzina.cz",
-        "image": "https://sidzina.cz/pavel-sidzina.jpg",
-        "address": {
-            "@type": "PostalAddress",
-            "addressLocality": "Ostrava",
-            "addressCountry": "CZ"
-        },
-        "email": "pavel@sidzina.cz",
-        "telephone": "+420776330588",
-        "sameAs": [
-            "https://ostrafski.cz",
-            "https://ostrafski-tisk.cz"
-        ]
-    }
-    </script>
-    
-    <!-- Additional SEO -->
-    <link rel="canonical" href="https://sidzina.cz">
-    <meta name="geo.region" content="CZ-10">
-    <meta name="geo.placename" content="Praha">
-    <meta name="geo.position" content="50.0755;14.4378">
-    <meta name="ICBM" content="50.0755, 14.4378">
-    
-    <link rel="stylesheet" href="style.css?v=4">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="preload" href="pavel-sidzina.jpg?v=3" as="image">
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='grad' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' style='stop-color:%2300bcd4;stop-opacity:1' /%3E%3Cstop offset='100%25' style='stop-color:%2326c6da;stop-opacity:1' /%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='50' cy='50' r='45' fill='url(%23grad)'/%3E%3Ctext x='50' y='65' font-family='Inter,sans-serif' font-size='40' font-weight='600' text-anchor='middle' fill='white'%3EPS%3C/text%3E%3C/svg%3E">
-</head>
-<body>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-4536CPWNKG"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-
-        gtag('config', 'G-4536CPWNKG');
-    </script>
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import schema from "../data/profile.json";
+---
+<BaseLayout title="Pavel Sidžina | Weby, AI a nezávislé e-shop konzultace" description="Tvořím weby a aplikace, automatizuji pomocí AI a zastupuji klienty při vývoji e-shopů. Konzultace, AI dohledatelnost a osobní schůzky v Ostravě." schema={schema} preloadPortrait>
     <div class="container">
         <!-- Hero Section -->
         <section class="hero" id="hero">
             <div class="hero-image">
-                <img src="pavel-sidzina.jpg?v=3" alt="Pavel Sidžina" class="profile-photo">
+                <img src="/pavel-sidzina.jpg?v=3" alt="Pavel Sidžina" class="profile-photo">
                 <div class="hero-overlay"></div>
             </div>
             <div class="hero-content">
                 <h1 class="hero-title">
                     Pavel Sidžina
                 </h1>
-                <span class="hero-subtitle">člověk, kterého chceš v týmu nebo na projektu</span>
+                <span class="hero-subtitle">člověk, kterého chcete v týmu nebo na projektu</span>
                 <div class="strengths-section">
                     <h3 class="strengths-title">Silné stránky</h3>
                     <div class="strengths">
@@ -150,11 +68,19 @@
                         <a href="#ai-weby" class="timeline-bar-link">
                             <div class="timeline-bar ai-highlighted" data-start="2025" data-end="2026+" data-duration="1+" data-current="true">
                                 <div class="bar-content">
-                                    <h3>Tvorba malých AI webů (2025+)</h3>
+                                    <h3>Tvorba webů, projektů a aplikací (2025+)</h3>
                                     <p>Kompetentní vedení AI</p>
                                 </div>
                             </div>
                         </a>
+                    </div>
+
+                    <div class="timeline-track">
+                        <div class="bar-content timeline-short-label">
+                            <h3>Automatizace pomocí AI (09/2026+)</h3>
+                            <p>Automatizace procesů a pracovních postupů</p>
+                        </div>
+                        <div class="timeline-bar" data-start="2026-09" data-end="2026+" data-current="true" aria-hidden="true"></div>
                     </div>
 
                     <div class="timeline-track">
@@ -167,12 +93,20 @@
                     </div>
 
                     <div class="timeline-track">
-                        <div class="timeline-bar" data-start="2024" data-end="2026+" data-duration="2">
+                        <div class="timeline-bar" data-start="2024" data-end="2026-06" data-duration="2">
                             <div class="bar-content">
-                                <h3>Výcvik terapie vnitřního vedení (2024-2026+)</h3>
-                                <p>Dokončuji intenzivní <a href="https://kompasemsobe.cz" target="_blank">terapeutický výcvik</a></p>
+                                <h3>Výcvik terapie vnitřního vedení (2024–06/2026)</h3>
+                                <p>Dokončený intenzivní <a href="https://kompasemsobe.cz" target="_blank">terapeutický výcvik</a></p>
                             </div>
                         </div>
+                    </div>
+
+                    <div class="timeline-track">
+                        <div class="bar-content timeline-short-label">
+                            <h3>Výcvik terapie vnitřního vedení – Masterclass (09/2026+)</h3>
+                            <p>Navazující <a href="https://kompasemsobe.cz" target="_blank">terapeutický výcvik</a></p>
+                        </div>
+                        <div class="timeline-bar" data-start="2026-09" data-end="2026+" data-current="true" aria-hidden="true"></div>
                     </div>
 
                     <div class="timeline-track">
@@ -203,10 +137,10 @@
                     </div>
 
                     <div class="timeline-track">
-                        <div class="timeline-bar" data-start="2012" data-end="2026+" data-duration="3+">
+                        <div class="timeline-bar" data-start="2012" data-end="2026-06" data-duration="14">
                             <div class="bar-content">
-                                <h3>Shopsys (2012+)</h3>
-                                <p>kodér / vedoucí / scrum master / nyní kodérská výpomoc <a href="https://shopsys.cz" target="_blank">shopsys.cz</a></p>
+                                <h3>Shopsys (2012–06/2026-5)</h3>
+                                <p>kodér / vedoucí / scrum master / kodérská výpomoc <a href="https://shopsys.cz" target="_blank">shopsys.cz</a></p>
                             </div>
                         </div>
                     </div>
@@ -225,10 +159,15 @@
             <div class="timeline-simple-mobile">
                 <a href="#ai-weby" class="timeline-row-mobile-link">
                     <div class="timeline-row-mobile ai-highlighted-mobile">
-                        <h3>Tvorba malých AI webů (2025+)</h3>
+                        <h3>Tvorba webů, projektů a aplikací (2025+)</h3>
                         <p>Kompetentní vedení AI</p>
                     </div>
                 </a>
+
+                <div class="timeline-row-mobile">
+                    <h3>Automatizace pomocí AI (09/2026+)</h3>
+                    <p>Automatizace procesů a pracovních postupů</p>
+                </div>
 
                 <div class="timeline-row-mobile">
                     <h3>Ibiseek.cz (2026+)</h3>
@@ -236,8 +175,13 @@
                 </div>
 
                 <div class="timeline-row-mobile">
-                    <h3>Výcvik terapie vnitřního vedení (2024-2026+)</h3>
-                    <p>Dokončuji intenzivní <a href="https://kompasemsobe.cz" target="_blank">terapeutický výcvik</a></p>
+                    <h3>Výcvik terapie vnitřního vedení (2024–06/2026)</h3>
+                    <p>Dokončený intenzivní <a href="https://kompasemsobe.cz" target="_blank">terapeutický výcvik</a></p>
+                </div>
+
+                <div class="timeline-row-mobile">
+                    <h3>Výcvik terapie vnitřního vedení – Masterclass (09/2026+)</h3>
+                    <p>Navazující <a href="https://kompasemsobe.cz" target="_blank">terapeutický výcvik</a></p>
                 </div>
 
                 <div class="timeline-row-mobile">
@@ -256,8 +200,8 @@
                 </div>
 
                 <div class="timeline-row-mobile">
-                    <h3>Shopsys (2012+)</h3>
-                    <p>kodér / vedoucí / scrum master / nyní kodérská výpomoc <a href="https://shopsys.cz" target="_blank">shopsys.cz</a></p>
+                    <h3>Shopsys (2012–06/2026-5)</h3>
+                    <p>kodér / vedoucí / scrum master / kodérská výpomoc <a href="https://shopsys.cz" target="_blank">shopsys.cz</a></p>
                 </div>
                 
                 <div class="timeline-row-mobile">
@@ -271,9 +215,9 @@
 
         <!-- When You Need Me Section -->
         <section class="when-section" id="when">
-            <h2 class="section-title">Kdy se ti můžu hodit</h2>
+            <h2 class="section-title">Kdy se vám můžu hodit</h2>
             <div class="when-grid">
-                <div class="when-item">
+                <div class="when-item" id="webove-aplikace">
                     <div class="when-icon">
                         <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
                             <!-- HTML tag -->
@@ -288,30 +232,47 @@
                             <circle cx="75" cy="65" r="2" fill="currentColor" opacity="0.6"/>
                         </svg>
                     </div>
-                    <h3>Vytvoření web prezentace</h3>
-                    <p>Když si chceš nechat <strong>rychle</strong> a jednoduše <strong>udělat web</strong> a nechceš do toho moc investovat</p>
+                    <h3>Webová prezentace nebo složitější aplikace</h3>
+                    <p>Když potřebujete <strong>nový web, vlastní aplikaci nebo interní nástroj</strong>. Pomůžu vám proměnit nápad ve funkční řešení – od jednoduché prezentace až po komplexnější digitální projekt.</p>
+                    <p><a href="/web-s-ai-ostrava/">Tvořme společně s AI osobně v Ostravě →</a></p>
                 </div>
                 
-                <div class="when-item">
+                <div class="when-item" id="eshop-konzultace">
                     <div class="when-icon">
                         <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                            <!-- Flexibilní rytmus -->
-                            <path d="M20,50 Q30,30 40,50 Q50,70 60,50 Q70,30 80,50" fill="none" stroke="currentColor" stroke-width="4"/>
-                            <!-- Osoby v různých pozicích -->
-                            <circle cx="25" cy="45" r="6" fill="currentColor"/>
-                            <circle cx="50" cy="65" r="6" fill="currentColor"/>
-                            <circle cx="75" cy="45" r="6" fill="currentColor"/>
-                            <!-- Individualita -->
-                            <path d="M25,52 L25,65" stroke="currentColor" stroke-width="2"/>
-                            <path d="M50,72 L50,85" stroke="currentColor" stroke-width="2"/>
-                            <path d="M75,52 L75,65" stroke="currentColor" stroke-width="2"/>
+                            <!-- E-commerce project oversight -->
+                            <rect x="16" y="16" width="68" height="64" rx="7" fill="none" stroke="currentColor" stroke-width="3"/>
+                            <path d="M16,30 H84" fill="none" stroke="currentColor" stroke-width="3"/>
+                            <circle cx="23" cy="23" r="2" fill="currentColor"/>
+                            <circle cx="30" cy="23" r="2" fill="currentColor"/>
+                            <path d="M25,43 H33 L39,61 H58 L64,45 H34" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                            <circle cx="42" cy="68" r="3" fill="currentColor"/>
+                            <circle cx="56" cy="68" r="3" fill="currentColor"/>
+                            <circle cx="76" cy="74" r="16" fill="var(--bg-dark)" stroke="currentColor" stroke-width="3"/>
+                            <path d="M69,74 L74,79 L83,69" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
                         </svg>
                     </div>
-                    <h3>Samořízený tým</h3>
-                    <p>Když potřebuješ nastavit, aby tým fungoval, doručoval a řídil si to sám a <strong>nechceš platit desítky hodin měsíčně</strong> za nového člověka ale třeba <strong>jen pár hodin</strong></p>
+                    <h3>Nezávislý konzultant při vývoji e-shopu</h3>
+                    <p>Plánujete nový e-shop nebo jeho modernizaci? Budu <strong>stát na vaší straně</strong> a zastupovat vaše zájmy při jednání s dodavatelem. Pomůžu vám s výběrem dodavatele, zadáním, komunikací i řešením problémů během implementace.</p>
+                    <p>Budu hlídat kvalitu, rozpočet, termíny a to, zda výsledný e-shop odpovídá vašim potřebám. Od prvního rozhodnutí až po spuštění budete mít v projektu zkušeného parťáka, který rozumí vývoji i e-commerce.</p>
+                </div>
+
+                <div class="when-item" id="ai-vyhledavani">
+                    <div class="when-icon">
+                        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                            <!-- AI search -->
+                            <circle cx="43" cy="43" r="24" fill="none" stroke="currentColor" stroke-width="4"/>
+                            <path d="M60,60 L82,82" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+                            <path d="M43,29 L46,40 L57,43 L46,46 L43,57 L40,46 L29,43 L40,40 Z" fill="currentColor"/>
+                            <path d="M77,17 L79,24 L86,26 L79,28 L77,35 L75,28 L68,26 L75,24 Z" fill="currentColor" opacity="0.8"/>
+                        </svg>
+                    </div>
+                    <h3>Lepší dohledatelnost projektů v AI vyhledávání</h3>
+                    <p>Pomůžu vám upravit obsah a strukturu webu tak, aby mu vyhledávače i AI asistenti lépe rozuměli a mohli ho nabídnout jako relevantní odpověď na dotazy potenciálních zákazníků.</p>
+                    <p><strong>Ukázka:</strong> <a href="https://ostrafski-tisk.cz" target="_blank" rel="noopener noreferrer">ostrafski-tisk.cz</a>. Zkuste se AI s webovým vyhledáváním zeptat: „Kde si v Ostravě nechat potisknout tričko s vlastním motivem?“</p>
                 </div>
                 
-                <div class="when-item">
+                <div class="when-item" id="kreativni-konzultace">
                     <div class="when-icon">
                         <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
                             <!-- Přesípací hodiny -->
@@ -336,16 +297,16 @@
                         </svg>
                     </div>
                     <h3>Kreativní vstupy</h3>
-                    <p>Potřebuješ k sobě někoho s otevřenou myslí a novými nápady? <strong> Neváhej se ozvat</strong></p>
+                    <p>Potřebujete k sobě někoho s otevřenou myslí a novými nápady? <strong>Ozvěte se</strong></p>
                 </div>
             </div>
         </section>
 
         <!-- AI Websites Section -->
         <section class="ai-section" id="ai-weby">
-            <h2 class="section-title">AI weby na míru</h2>
+            <h2 class="section-title">Weby, projekty a aplikace na míru</h2>
             <div class="ai-content">
-                <p>Specializuji se na tvorbu malých webových aplikací s využitím AI technologií. Rychlý vývoj, moderní design a efektivní řešení pro vaše potřeby.</p>
+                <p>Tvořím webové prezentace, interaktivní aplikace i komplexnější digitální projekty na míru. Ať už potřebujete interní nástroj, propojení systémů nebo automatizaci rutinní práce, pomůžu vám najít vhodné řešení. Propojuji zkušenosti z vývoje a produktového řízení s možnostmi AI – od prvního nápadu přes funkční prototyp až po hotový produkt.</p>
                 <div class="ai-features">
                     <div class="ai-feature">
                         <div class="ai-icon">
@@ -371,7 +332,7 @@
                             </svg>
                         </div>
                         <h3>Rychlý vývoj</h3>
-                        <p>Od návrhu k hotovému webu v rekordním čase</p>
+                        <p>Od návrhu přes funkční prototyp až po hotový web nebo aplikaci</p>
                     </div>
                     <div class="ai-feature">
                         <div class="ai-icon">
@@ -466,8 +427,8 @@
                             <path d="M50,60 Q48,57 45,60 Q48,65 50,62 Q52,65 55,60 Q52,57 50,60" fill="currentColor" opacity="0.6"/>
                         </svg>
                     </div>
-                    <h3>Další zákazníky pro AI weby</h3>
-                    <p>Baví mě to, je to dobrá oddychovka a budu rád, když tím někomu pomůžu udělat jednoduchou prezentaci.</p>
+                    <h3>Nové webové a aplikační projekty</h3>
+                    <p>Baví mě proměňovat nápady ve funkční produkty. Rád pomůžu s novým webem, vlastní aplikací i automatizací, která vám ušetří čas.</p>
                 </div>
                 <div class="seek-item">
                     <div class="seek-icon">
@@ -661,7 +622,7 @@
         <!-- Contact Footer -->
         <footer class="contact-footer" id="contact">
             <div class="contact-content">
-                <h2>Nezapomeň se ozvat</h2>
+                <h2>Ozvěte se</h2>
                 <div class="contact-grid">
                     <div class="contact-item">
                         <strong>Email:</strong>
@@ -680,6 +641,17 @@
                         157 731 0016 / 3030 (airbank)
                     </div>
                 </div>
+                <div class="meeting-card" id="schuzka">
+                    <div class="meeting-info">
+                        <h3>Potkejme se osobně v Ostravě nebo kdekoliv</h3>
+                        <p>Máte nápad, projekt nebo konkrétní problém? Domluvme si osobní schůzku v showroomu Ostrafski nebo jinde podle domluvy. Probereme možnosti a zjistíme, jestli si můžeme vzájemně pomoct a vytvořit něco smysluplného.</p>
+                        <address><strong>Showroom Ostrafski</strong><br>Střední 4, Ostrava</address>
+                        <div class="meeting-actions">
+                            <a class="primary-action" href="/web-s-ai-ostrava/">Domluvit osobní schůzku →</a>
+                        </div>
+                    </div>
+                    <iframe class="meeting-map" title="Mapa – showroom Ostrafski, Střední 4, Ostrava" src="https://maps.google.com/maps?q=St%C5%99edn%C3%AD%204%2C%20Ostrava&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+                </div>
                 <div class="links">
                     <a href="https://ostrafski.cz" target="_blank">ostrafski.cz</a>
                     <a href="https://ostrafski-tisk.cz" target="_blank">ostrafski-tisk.cz</a>
@@ -688,6 +660,5 @@
         </footer>
     </div>
 
-    <script src="script.js"></script>
-</body>
-</html>
+    <script is:inline src="/script.js"></script>
+</BaseLayout>

@@ -1,0 +1,97 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import schema from "../../data/showroom.json";
+---
+<BaseLayout title="Programování vašeho webu s AI v Ostravě | Pavel Sidžina" description="Přijďte osobně probrat tvorbu webu nebo aplikace pomocí AI v Ostravě. Společně najdeme řešení a můžeme začít prototypem. Domluvte si schůzku." schema={schema}>
+    <div class="container landing-page">
+        <header class="landing-nav">
+            <a class="landing-home" href="/">Pavel Sidžina</a>
+            <a class="landing-nav-phone" href="tel:+420776330588">776 330 588</a>
+        </header>
+        <main>
+            <section class="landing-hero showroom-hero">
+                <div class="showroom-slides" aria-hidden="true">
+                    <img class="showroom-slide" src="/images/showroom/stredni-4-ostrava-1.webp" width="1920" height="1080" alt="" fetchpriority="high">
+                    <img class="showroom-slide" src="/images/showroom/stredni-4-ostrava-2.webp" width="1920" height="1080" alt="">
+                    <img class="showroom-slide" src="/images/showroom/stredni-4-ostrava-3.webp" width="1920" height="1080" alt="">
+                </div>
+                <div class="landing-hero-copy">
+                    <span class="landing-eyebrow">Osobní spolupráce · Ostrava centrum</span>
+                    <h1>Programování vašeho webu <span>s AI v Ostravě</span></h1>
+                    <p class="landing-lead">Máte nápad na web, aplikaci nebo nástroj, který by vám usnadnil práci? Přijďte za mnou do showroomu Ostrafski. Společně si sedneme, probereme, co opravdu potřebujete, a díky AI můžeme rovnou začít tvořit.</p>
+                    <div class="meeting-actions landing-actions">
+                        <a class="primary-action" href="tel:+420776330588">Zavolat · 776 330 588</a>
+                        <a href="#kontakt">Kde se potkáme</a>
+                    </div>
+                    <p class="landing-note">Nemusíte umět programovat ani mít hotové zadání. Stačí nápad a chuť ho posunout dál.</p>
+                </div>
+                <div class="showroom-hero-footer">
+                    <div class="showroom-person">
+                        <img src="/pavel-sidzina.jpg?v=3" width="56" height="56" alt="">
+                        <div><strong>Pavel Sidžina</strong><span>Vývoj a e-commerce od roku 2012</span></div>
+                    </div>
+                    <div class="showroom-photo-info">
+                        <span>Skutečné prostory showroomu · Střední 4, Ostrava</span>
+                        <button type="button" class="showroom-pause" hidden>Pozastavit fotografie</button>
+                    </div>
+                </div>
+            </section>
+            <section class="landing-section landing-experience" aria-labelledby="zkusenosti">
+                <div class="landing-experience-year">
+                    <strong>2012</strong>
+                    <span>Od tohoto roku se věnuji vývoji a e-commerce</span>
+                </div>
+                <div>
+                    <h2 id="zkusenosti">Zkušenosti z obou stran e-shopu</h2>
+                    <p>Od roku 2012 se věnuji kódování, programování a e-commerce. Pracoval jsem v Shopsys i na e-shopu Růžový slon a znám vývoj od technické stránky přes vedení týmu až po samotný provoz.</p>
+                    <p>Od roku 2024 mám také vlastní e-shop <a href="https://ostrafski.cz/" target="_blank" rel="noopener noreferrer">ostrafski.cz</a>. Vím tedy i z vlastní zkušenosti, co podnikatel od webu potřebuje, aby mu skutečně pomáhal. AI je pro mě další způsob, jak tyto zkušenosti využít při tvorbě praktických řešení.</p>
+                    <a class="landing-text-link" href="/#experience">Více o mých pracovních zkušenostech →</a>
+                </div>
+            </section>
+            <section class="landing-section" aria-labelledby="prubeh">
+                <h2 id="prubeh">Jak může naše spolupráce vypadat</h2>
+                <div class="landing-steps">
+                    <article><span>01</span><h3>Probereme váš nápad</h3><p>Ujasníme si, komu má web nebo aplikace sloužit, co má umět a jaký výsledek vám dává smysl.</p></article>
+                    <article><span>02</span><h3>Začneme tvořit s AI</h3><p>Podle rozsahu projektu můžeme na místě zkusit návrh, ukázku funkce nebo první prototyp. Uvidíte, jak se nápad mění v konkrétní řešení.</p></article>
+                    <article><span>03</span><h3>Domluvíme se na dalším kroku</h3><p>Společně vybereme vhodný postup, rozsah spolupráce a další vývoj. Cílem je něco užitečného pro vás, ne zbytečná práce navíc.</p></article>
+                </div>
+            </section>
+            <section class="landing-section landing-ideas" aria-labelledby="moznosti">
+                <h2 id="moznosti">Co můžeme společně vytvořit?</h2>
+                <p>Od jednoduché webové prezentace přes interní aplikaci až po automatizaci opakujících se úkolů.</p>
+                <div class="landing-tags"><span>Webové prezentace</span><span>Webové aplikace</span><span>Interní nástroje</span><span>AI automatizace</span></div>
+                <a href="/#ai-weby" class="landing-text-link">Podívejte se na ukázky mých projektů →</a>
+            </section>
+            <section class="landing-section" id="kontakt" aria-labelledby="kontakt-title">
+                <h2 id="kontakt-title">Potkejme se osobně v Ostravě</h2>
+                <div class="meeting-card">
+                    <div class="meeting-info">
+                        <h3>Showroom Ostrafski</h3>
+                        <address>Střední 4, Ostrava</address>
+                        <p>Termín si prosím domluvte předem. Zavolejte mi nebo napište, co máte v hlavě. Rád s vámi proberu možnosti.</p>
+                        <div class="landing-contact">
+                            <a href="tel:+420776330588">+420 776 330 588</a>
+                            <a href="mailto:pavel@sidzina.cz">pavel@sidzina.cz</a>
+                        </div>
+                        <div class="meeting-actions landing-actions">
+                            <a class="primary-action" href="tel:+420776330588">Zavolat a domluvit schůzku</a>
+                            <a href="mailto:pavel@sidzina.cz?subject=Osobn%C3%AD%20sch%C5%AFzka%20%E2%80%93%20tvorba%20webu%20s%20AI">Napsat e-mail</a>
+                            <a href="https://www.google.com/maps/search/?api=1&amp;query=Ostrafski%2C%20St%C5%99edn%C3%AD%204%2C%20Ostrava" target="_blank" rel="noopener noreferrer">Otevřít v Google Maps</a>
+                        </div>
+                    </div>
+                    <iframe class="meeting-map" title="Mapa – showroom Ostrafski, Střední 4, Ostrava" src="https://maps.google.com/maps?q=St%C5%99edn%C3%AD%204%2C%20Ostrava&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+                </div>
+            </section>
+        </main>
+        <footer class="landing-footer"><a href="/">← Zpět na sidzina.cz</a><span>Pavel Sidžina · Ostrava</span></footer>
+    </div>
+    <script is:inline>
+        const showroomHero = document.querySelector('.showroom-hero');
+        const pauseButton = showroomHero.querySelector('.showroom-pause');
+        pauseButton.hidden = false;
+        pauseButton.addEventListener('click', () => {
+            const paused = showroomHero.classList.toggle('showroom-paused');
+            pauseButton.textContent = paused ? 'Spustit fotografie' : 'Pozastavit fotografie';
+        });
+    </script>
+</BaseLayout>

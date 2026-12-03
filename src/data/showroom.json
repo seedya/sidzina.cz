@@ -1,0 +1,76 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://sidzina.cz/web-s-ai-ostrava/#webpage",
+      "url": "https://sidzina.cz/web-s-ai-ostrava/",
+      "name": "Programování vašeho webu s AI v Ostravě | Pavel Sidžina",
+      "description": "Přijďte osobně probrat tvorbu webu nebo aplikace pomocí AI v Ostravě. Společně najdeme řešení a můžeme začít prototypem. Domluvte si schůzku.",
+      "inLanguage": "cs-CZ",
+      "isPartOf": {
+        "@type": "WebSite",
+        "@id": "https://sidzina.cz/#website",
+        "url": "https://sidzina.cz/",
+        "name": "Pavel Sidžina"
+      },
+      "mainEntity": {
+        "@id": "https://sidzina.cz/#service-1"
+      },
+      "dateModified": "2026-12-03"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://sidzina.cz/#service-1",
+      "url": "https://sidzina.cz/web-s-ai-ostrava/",
+      "name": "Programování webů a aplikací s AI",
+      "serviceType": "Tvorba webů, projektů a aplikací",
+      "description": "Osobní konzultace a společné hledání řešení pro webové prezentace, aplikace, interní nástroje a digitální projekty s využitím AI. Podle zadání lze začít tvorbou funkčního prototypu.",
+      "provider": {
+        "@id": "https://sidzina.cz/#pavel-sidzina"
+      },
+      "availableChannel": {
+        "@type": "ServiceChannel",
+        "serviceLocation": {
+          "@id": "https://sidzina.cz/#showroom"
+        },
+        "servicePhone": {
+          "@type": "ContactPoint",
+          "telephone": "+420776330588",
+          "email": "pavel@sidzina.cz",
+          "contactType": "Domluva schůzky"
+        }
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://sidzina.cz/#pavel-sidzina",
+      "name": "Pavel Sidžina",
+      "url": "https://sidzina.cz/",
+      "image": "https://sidzina.cz/pavel-sidzina.jpg?v=3",
+      "email": "pavel@sidzina.cz",
+      "telephone": "+420776330588",
+      "workLocation": {
+        "@id": "https://sidzina.cz/#showroom"
+      },
+      "description": "Vývojář a nezávislý e-commerce konzultant se zkušenostmi s kódováním, programováním a e-shopy od roku 2012. Od roku 2024 provozuje vlastní e-shop ostrafski.cz."
+    },
+    {
+      "@type": "Place",
+      "@id": "https://sidzina.cz/#showroom",
+      "name": "Showroom Ostrafski – osobní schůzky po domluvě",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Střední 4",
+        "addressLocality": "Ostrava",
+        "addressCountry": "CZ"
+      },
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=Ostrafski%2C%20St%C5%99edn%C3%AD%204%2C%20Ostrava",
+      "image": [
+        "https://sidzina.cz/images/showroom/stredni-4-ostrava-1.webp",
+        "https://sidzina.cz/images/showroom/stredni-4-ostrava-2.webp",
+        "https://sidzina.cz/images/showroom/stredni-4-ostrava-3.webp"
+      ]
+    }
+  ]
+}

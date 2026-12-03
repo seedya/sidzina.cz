@@ -1,0 +1,5 @@
+# Public portfolio: search engines and AI search crawlers may access its content.
+User-agent: *
+Allow: /
+
+Sitemap: https://sidzina.cz/sitemap-index.xml
