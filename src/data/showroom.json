@@ -5,8 +5,8 @@
       "@type": "WebPage",
       "@id": "https://sidzina.cz/web-s-ai-ostrava/#webpage",
       "url": "https://sidzina.cz/web-s-ai-ostrava/",
-      "name": "Programování vašeho webu s AI v Ostravě | Pavel Sidžina",
-      "description": "Přijďte osobně probrat tvorbu webu nebo aplikace pomocí AI v Ostravě. Společně najdeme řešení a můžeme začít prototypem. Domluvte si schůzku.",
+      "name": "Tvorba webů pomocí AI Ostrava | Pavel Sidžina",
+      "description": "Tvořím moderní webové stránky a aplikace pro podnikatele a firmy. Více než 10 let zkušeností s vývojem, osobní přístup a efektivní využití AI. Ostrava i celá ČR.",
       "inLanguage": "cs-CZ",
       "isPartOf": {
         "@type": "WebSite",
@@ -23,9 +23,9 @@
       "@type": "Service",
       "@id": "https://sidzina.cz/#service-1",
       "url": "https://sidzina.cz/web-s-ai-ostrava/",
-      "name": "Programování webů a aplikací s AI",
-      "serviceType": "Tvorba webů, projektů a aplikací",
-      "description": "Osobní konzultace a společné hledání řešení pro webové prezentace, aplikace, interní nástroje a digitální projekty s využitím AI. Podle zadání lze začít tvorbou funkčního prototypu.",
+      "name": "Tvorba webů pomocí AI",
+      "serviceType": "Tvorba webových stránek a aplikací na míru s využitím AI",
+      "description": "Moderní weby a aplikace pro podnikatele a firmy, osobní přístup zkušeného vývojáře a efektivní využití AI. Tvorba nového webu, modernizace webových stránek, interní nástroje a automatizace. Cena podle rozsahu projektu, domluvená předem.",
       "provider": {
         "@id": "https://sidzina.cz/#pavel-sidzina"
       },
@@ -40,6 +40,14 @@
           "email": "pavel@sidzina.cz",
           "contactType": "Domluva schůzky"
         }
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Česká republika"
+      },
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Podnikatelé a firmy"
       }
     },
     {

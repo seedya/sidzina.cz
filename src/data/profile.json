@@ -175,11 +175,19 @@
       "@type": "Service",
       "@id": "https://sidzina.cz/#service-1",
       "url": "https://sidzina.cz/web-s-ai-ostrava/",
-      "name": "Tvorba webů, projektů a aplikací",
-      "serviceType": "Tvorba webů, projektů a aplikací",
-      "description": "Webové prezentace, interaktivní aplikace, interní nástroje a propojení systémů. Od myšlenky přes funkční prototyp po hotový produkt.",
+      "name": "Tvorba webů pomocí AI",
+      "serviceType": "Tvorba webových stránek a aplikací na míru s využitím AI",
+      "description": "Moderní weby a aplikace pro podnikatele a firmy, osobní přístup zkušeného vývojáře a efektivní využití AI. Tvorba nového webu, modernizace webových stránek, interní nástroje a automatizace. Cena podle rozsahu projektu, domluvená předem.",
       "provider": {
         "@id": "https://sidzina.cz/#pavel-sidzina"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Česká republika"
+      },
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Podnikatelé a firmy"
       }
     },
     {

@@ -1,4 +1,9 @@
-# Public portfolio: search engines and AI search crawlers may access its content.
+# Search and AI-search crawlers can access the public portfolio.
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: OAI-SearchBot
+Allow: /
+
 User-agent: *
 Allow: /
 
